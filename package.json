@@ -1,0 +1,50 @@
+{
+  "name": "@cheapchat/node",
+  "version": "0.1.0",
+  "description": "Official Node.js client for the cheapChat API — DMs, comments, automations and publishing on Instagram and Facebook.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "cheapchat",
+    "instagram",
+    "facebook",
+    "messenger",
+    "dm",
+    "social media api",
+    "comment to dm"
+  ],
+  "homepage": "https://developers.cheapchat.tech/docs/ai/node-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CheapChat-tech/cheapchat-node.git"
+  },
+  "bugs": "https://github.com/CheapChat-tech/cheapchat-node/issues",
+  "scripts": {
+    "gen": "openapi-typescript openapi.json -o src/openapi.ts && node scripts/generate.mjs",
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "node --test test/client.test.mjs",
+    "prepublishOnly": "npm run gen && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "openapi-typescript": "^7.6.0",
+    "typescript": "^5.7.0"
+  }
+}
