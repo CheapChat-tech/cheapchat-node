@@ -3,10 +3,8 @@
 Official Node.js client for the [cheapChat API](https://developers.cheapchat.tech): read and send Instagram & Facebook DMs, reply to comments, run comment→DM automations and publish posts.
 
 ```bash
-npm install github:CheapChat-tech/cheapchat-node
+npm install @cheapchat/node
 ```
-
-The npm release (`@cheapchat/node`) is not published yet, so install from GitHub for now.
 
 ```ts
 import CheapChat from '@cheapchat/node'
